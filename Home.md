@@ -1,7 +1,7 @@
 Welcome to the Sprangular wiki!
 
 - [Setup Guide](setup-guide)
-- [Upgrading from spree_frontend](upgrading-from-spree_frontend)
+- [Migrating from spree_frontend](upgrading-from-spree_frontend)
 - [Caching](caching)
 - [Prerendering](prerendering)
 - [Overriding a view](overriding-a-view)
