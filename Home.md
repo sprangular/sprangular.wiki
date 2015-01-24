@@ -9,3 +9,4 @@ Welcome to the Sprangular wiki!
 - [Handling Events](handling-events)
 - [Creating a Sprangular extension/gem](creating-a-sprangular-extension-gem)
 - [Using a Sprangular extension/gem](using-a-sprangular-extension-gem)
+- [Development Guide](development-guide)
