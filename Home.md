@@ -5,4 +5,5 @@ Welcome to the Sprangular wiki!
 - [Overriding a view](overriding-view)
 - [Adding a route](adding-route)
 - [Modifying an existing route](modifying-route)
-- [Adding Sprangular to a gem](gem-guide)
+- [Creating a Sprangular extension/gem](gem-setup-guide)
+- [Using a Sprangular extension/gem](gem-usage-guide)
