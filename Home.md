@@ -2,8 +2,8 @@ Welcome to the Sprangular wiki!
 
 - [Setup Guide](setup-guide)
 - [Caching](caching)
-- [Overriding a view](overriding-view)
-- [Adding a route](adding-route)
-- [Modifying an existing route](modifying-route)
-- [Creating a Sprangular extension/gem](gem-setup-guide)
-- [Using a Sprangular extension/gem](gem-usage-guide)
+- [Overriding a view](overriding-a-view)
+- [Adding a route](adding-a-route)
+- [Modifying an existing route](modifying-an-exisitng-route)
+- [Creating a Sprangular extension/gem](creating-a-sprangular-extension-gem)
+- [Using a Sprangular extension/gem](using-a-sprangular-extension-gem)
