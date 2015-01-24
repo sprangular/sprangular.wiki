@@ -8,6 +8,5 @@ Welcome to the Sprangular wiki!
 - [Adding a route](adding-a-route)
 - [Modifying an existing route](modifying-an-exisitng-route)
 - [Handling Events](handling-events)
-- [Creating a Sprangular extension/gem](creating-a-sprangular-extension-gem)
-- [Using a Sprangular extension/gem](using-a-sprangular-extension-gem)
+- [Extensions/Gems](Sprangular-extensions-gems)
 - [Development Guide](development-guide)
