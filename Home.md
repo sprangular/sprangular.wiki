@@ -1,6 +1,7 @@
 Welcome to the Sprangular wiki!
 
 - [Setup Guide](setup-guide)
+- [Upgrading from spree_frontend](upgrading-from-spree_frontend)
 - [Caching](caching)
 - [Overriding a view](overriding-a-view)
 - [Adding a route](adding-a-route)
