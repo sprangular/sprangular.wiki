@@ -1,4 +1,7 @@
-# Create a spree extension
+
+This is an example of creating a Sprangular extension. We will create a module called `Example`, with one route `/test` which will use a controller `TestCtrl`.
+
+# Create a Spree extension
 
 ```shell
 spree extension example
@@ -11,7 +14,7 @@ mkdir -p app/assets/templates \
          app/assets/javascripts/sprangular/example/controllers
 ```
 
-# Create a Angular module
+# Define an Angular module
 
 It can depend on Sprangular if needed:
 
@@ -20,7 +23,7 @@ It can depend on Sprangular if needed:
 angular.module('Example', ['Sprangular'])
 ```
 
-# Create a Route
+# Define Routes
 
 ```coffeescript
 # in app/assets/javascripts/sprangular/example/routes.coffee
@@ -32,7 +35,7 @@ angular.module('Example')
            templateUrl: 'test/index.html'
 ```
 
-# Create a Controller
+# Define Controllers
 
 ```coffeescript
 # in app/assets/javascripts/sprangular/example/controllers/test.coffee
@@ -40,9 +43,21 @@ angular.module('Example').controller 'TestCtrl', ($scope) ->
   $scope.message = "Hello World!"
 ```
 
-# Create a Template
+# Add a Template
 
 ```slim
 // app/assets/templates/test/index.html.slim
 h1(ng-bind="message")
+```
+
+# Define a manifest js
+
+This manifest js will be used by the host app to require all the js at once.
+
+```js
+// in app/assets/javscripts/sprangular/example.js
+
+//= require example/module
+//= require example/routes
+//= require_tree example/controllers
 ```
