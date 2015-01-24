@@ -7,7 +7,8 @@ spree extension example
 # Add folders
 
 ```shell
-mkdir -p app/assets/templates app/assets/javascripts/sprangular/example/controllers
+mkdir -p app/assets/templates \
+         app/assets/javascripts/sprangular/example/controllers
 ```
 
 # Create a Angular module
