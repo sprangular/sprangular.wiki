@@ -7,14 +7,14 @@ This is an example of creating a Sprangular extension. We will create a module c
 spree extension example
 ```
 
-# Add folders
+## Add folders
 
 ```shell
 mkdir -p app/assets/templates \
          app/assets/javascripts/sprangular/example/controllers
 ```
 
-# Define an Angular module
+## Define an Angular module
 
 It can depend on Sprangular if needed:
 
@@ -23,7 +23,7 @@ It can depend on Sprangular if needed:
 angular.module('Example', ['Sprangular'])
 ```
 
-# Define Routes
+## Define Routes
 
 ```coffeescript
 # in app/assets/javascripts/sprangular/example/routes.coffee
@@ -35,7 +35,7 @@ angular.module('Example')
            templateUrl: 'test/index.html'
 ```
 
-# Define Controllers
+## Define Controllers
 
 ```coffeescript
 # in app/assets/javascripts/sprangular/example/controllers/test.coffee
@@ -43,14 +43,14 @@ angular.module('Example').controller 'TestCtrl', ($scope) ->
   $scope.message = "Hello World!"
 ```
 
-# Add a Template
+## Add a Template
 
 ```slim
 // app/assets/templates/test/index.html.slim
 h1(ng-bind="message")
 ```
 
-# Define a manifest js
+## Define a manifest js
 
 This manifest js will be used by the host app to require all the js at once.
 
@@ -61,3 +61,33 @@ This manifest js will be used by the host app to require all the js at once.
 //= require example/routes
 //= require_tree example/controllers
 ```
+
+# Use in host app
+
+## Update Gemfile
+
+```ruby
+gem 'spree_example', github: 'me/spree_example'
+```
+
+## Add dependency to asset pipeline
+
+```javascript
+// in application.js
+...
+//= require sprangular
+//= require example
+...
+```
+
+## Add angular dependency
+
+```coffee
+# in app/assets/javascripts/sprangular/host.coffee
+
+angular.module 'YourApp', ['Sprangular', 'Example']
+```
+
+## Test it out
+
+Visit `#!/test` to see the results.
