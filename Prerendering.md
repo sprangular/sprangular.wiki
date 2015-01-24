@@ -1,4 +1,4 @@
-Sprangular uses client-side rendering, to make pages indexable to search engines we've added support for [prerender.io](http://prerender.io)
+Sprangular uses client-side rendering, making it hard for search engines to index content. To make pages indexable, we've added support for [prerender.io](http://prerender.io)
 
 # Configuring
 
