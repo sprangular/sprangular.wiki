@@ -11,7 +11,7 @@ cp $(bundle show sprangular)/app/assets/templates/products/show.html.slim app/as
 
 # Copying all templates
 
-You can copy all templates when setting up your app, by passing the `--copy-templates` option to `sprangular:install`
+You can copy all templates when setting up your app by passing the `--copy-templates` option to the `sprangular:install` generator.
 
 ```
 rails generate sprangular:install --copy-templates
