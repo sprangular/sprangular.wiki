@@ -1,5 +1,3 @@
-# Development
-
 This gem contains a dummy spree app in the `spec/dummy` folder. You can use that to test out changes when modifying this gem. Just bootstrap the database and start the server:
 
 ```shell
