@@ -23,17 +23,7 @@ gem 'spree_auth_devise', github: 'spree/spree_auth_devise', branch: spree_branch
 gem 'sprangular',        github: 'DynamoMTL/sprangular'
 ```
 
-# Disable Minification
-
-Minification is not yet supported, so remove or comment the `uglifier` gem in your `Gemfile`.
-
-And in your `config/environments/production.rb`, comment out `js_compressor`:
-
-```
-# config.assets.js_compressor = :uglifier
-```
-
-# Update bundle
+# Update your bundle
 
 Run bundler
 
