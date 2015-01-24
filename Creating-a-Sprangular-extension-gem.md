@@ -5,6 +5,7 @@ This is an example of creating a Sprangular extension. We will create a module c
 
 ```shell
 spree extension example
+cd spree_example
 ```
 
 ## Add folders
