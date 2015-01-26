@@ -77,7 +77,7 @@ gem 'spree_example', github: 'me/spree_example'
 // in application.js
 ...
 //= require sprangular
-//= require example
+//= require sprangular/example
 ...
 ```
 
