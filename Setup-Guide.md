@@ -34,7 +34,7 @@ bundle
 # Install Spree
 
 ```
-spree install --auto-accept
+rails generate spree:install
 ```
 
 # Install Sprangular
