@@ -7,6 +7,7 @@ Welcome to the Sprangular wiki!
 - [Overriding a view](overriding-a-view)
 - [Adding a route](adding-a-route)
 - [Modifying an existing route](modifying-an-existing-route)
+- [Extending a service](extending-a-service)
 - [Handling Events](handling-events)
 - [Extensions/Gems](Sprangular-extensions-gems)
 - [Development Guide](development-guide)
