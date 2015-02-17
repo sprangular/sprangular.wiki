@@ -7,7 +7,8 @@ We will create a module called `Example`, with one route `/test` which will use 
 
 ```shell
 spree extension example
-cd spree_example
+mv spree_example sprangular_example
+cd sprangular_example
 ```
 
 ## Add folders
@@ -70,7 +71,7 @@ This manifest js will be used by the host app to require all the js at once.
 ## Update Gemfile
 
 ```ruby
-gem 'spree_example', github: 'me/spree_example'
+gem 'sprangular_example', github: 'me/sprangular_example'
 ```
 
 ## Add dependency to asset pipeline
