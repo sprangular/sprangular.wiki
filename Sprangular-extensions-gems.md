@@ -1,7 +1,7 @@
 
 This is a short tutorial for creating a Sprangular extension. To see a fully working extension, check out the [sprangular_static_content](https://github.com/sprangular/sprangular_static_content) gem.
 
-We will create a module called `Example`, with one route `/test` which will use a controller `TestCtrl`.
+We will create a module called `Sprangular.Example`, with one route `/test` which will use a controller `TestCtrl`.
 
 # Create a Spree extension
 
