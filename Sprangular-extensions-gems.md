@@ -23,14 +23,14 @@ It can depend on Sprangular if needed:
 
 ```coffeescript
 # in app/assets/javascripts/sprangular/example/module.coffee
-angular.module('Example', ['Sprangular'])
+angular.module('Sprangular.Example', ['Sprangular'])
 ```
 
 ## Define Routes
 
 ```coffeescript
 # in app/assets/javascripts/sprangular/example/routes.coffee
-angular.module('Example')
+angular.module('Sprangular.Example')
        .config ($routeProvider) ->
          
          $routeProvider.when '/test',
@@ -42,7 +42,7 @@ angular.module('Example')
 
 ```coffeescript
 # in app/assets/javascripts/sprangular/example/controllers/test.coffee
-angular.module('Example').controller 'TestCtrl', ($scope) ->
+angular.module('Sprangular.Example').controller 'TestCtrl', ($scope) ->
   $scope.message = "Hello World!"
 ```
 
@@ -88,7 +88,7 @@ gem 'spree_example', github: 'me/spree_example'
 ```coffee
 # in app/assets/javascripts/sprangular/host.coffee
 
-angular.module 'YourApp', ['Sprangular', 'Example']
+angular.module 'YourApp', ['Sprangular', 'Sprangular.Example']
 ```
 
 ## Test it out
