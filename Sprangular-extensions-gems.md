@@ -11,6 +11,7 @@ We will create a module called `Sprangular.Example`, with one route `/test` whic
 spree extension example
 mv spree_example sprangular_example
 cd sprangular_example
+mv spree_example.gemspec sprangular_example.gemspec
 ```
 
 ## Add folders
