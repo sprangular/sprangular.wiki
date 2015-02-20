@@ -12,6 +12,7 @@ spree extension example
 mv spree_example sprangular_example
 cd sprangular_example
 mv spree_example.gemspec sprangular_example.gemspec
+rm -rf app/assets/javascripts/spree
 ```
 
 ## Add folders
