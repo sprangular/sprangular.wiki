@@ -62,7 +62,7 @@ This manifest js will be used by the host app to require all the js at once.
 //= require_tree example/controllers
 ```
 
-# Use in host app
+# Configure & test with host app
 
 ## Update Gemfile
 
