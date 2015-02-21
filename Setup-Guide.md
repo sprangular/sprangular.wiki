@@ -12,6 +12,6 @@ The, create your sprangular project
 sprangular install <your-app-name>
 ```
 
-Now, take a coffee break.
+All done, now time for a coffee break.
 
 For full step-by-step instructions, see: [Manual Setup Guide](manual-setup-guide)
