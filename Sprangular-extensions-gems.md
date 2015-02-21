@@ -5,12 +5,12 @@ To see a fully working extension, check out the [sprangular_static_content](http
 
 We will create a module called `Sprangular.Example`, with one route `/test` which will use a controller named `TestCtrl`.
 
-# Installer sprangular_cmd
+# Install sprangular's CLI
 
 ```shell
-gem install sprangular_cmd
+gem install sprangular_cli
 ```
-# Create a Spree extension
+# Create a Spree extension with CLI
 
 ```shell
 sprangular extension example
