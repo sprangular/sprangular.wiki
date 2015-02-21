@@ -5,21 +5,16 @@ To see a fully working extension, check out the [sprangular_static_content](http
 
 We will create a module called `Sprangular.Example`, with one route `/test` which will use a controller named `TestCtrl`.
 
+# Installer sprangular_cmd
+
+```shell
+gem install sprangular_cmd
+```
 # Create a Spree extension
 
 ```shell
-spree extension example
-mv spree_example sprangular_example
+sprangular extension example
 cd sprangular_example
-mv spree_example.gemspec sprangular_example.gemspec
-rm -rf app/assets/javascripts/spree app/assets/stylesheets/spree lib/generators
-```
-
-## Add folders
-
-```shell
-mkdir -p app/assets/templates \
-         app/assets/javascripts/sprangular/example/controllers
 ```
 
 ## Define an Angular module
