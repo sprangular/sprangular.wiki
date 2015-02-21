@@ -1,4 +1,3 @@
-
 # Create a Rails project
 
 ```
