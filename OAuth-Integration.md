@@ -8,11 +8,11 @@ Add `spree_social` to your `Gemfile`:
 gem 'spree_social', github: 'spree-contrib/spree_social', branch: '2-4-stable'
 ```
 
-# Setup an Authentication Method
+## Setup an Authentication Method
 
 See [spree_social's README](https://github.com/spree-contrib/spree_social/blob/2-4-stable/README.md) for intructions
 
-# Add a link to login/signup pages
+## Add links
 
 ```slim
 // in app/assets/templates/account/signin.html.slim
