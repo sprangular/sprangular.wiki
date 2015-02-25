@@ -8,6 +8,13 @@ Add `spree_social` to your `Gemfile`:
 gem 'spree_social', github: 'spree-contrib/spree_social', branch: '2-4-stable'
 ```
 
+Run bundler & install:
+
+```shell
+bundle
+rails generate spree_social:install
+```
+
 ## Setup an Authentication Method
 
 See [spree_social's README](https://github.com/spree-contrib/spree_social/blob/2-4-stable/README.md#spree-setup-to-utilize-oauth-sources) for intructions
