@@ -10,4 +10,5 @@ Welcome to the Sprangular wiki!
 - [Extending a service](extending-a-service)
 - [Handling Events](handling-events)
 - [Extensions/Gems](Sprangular-extensions-gems)
+- [OAuth Integration](OAuth-integration)
 - [Development Guide](development-guide)
