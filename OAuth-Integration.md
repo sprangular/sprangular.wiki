@@ -17,7 +17,7 @@ rails generate spree_social:install
 
 ## Setup an Authentication Method
 
-See [spree_social's README](https://github.com/spree-contrib/spree_social/blob/2-4-stable/README.md#spree-setup-to-utilize-oauth-sources) for intructions
+See [spree_social's README](https://github.com/spree-contrib/spree_social/blob/2-4-stable/README.md#spree-setup-to-utilize-oauth-sources) for instructions
 
 ## Add links
 
