@@ -27,8 +27,8 @@ h1 Sign in with
 
 ul
   li
-    a(href="/users/uath/facebook") Facebook
+    a(href="/users/auth/facebook") Facebook
   
   li    
-    a(href="/users/uath/twitter") Twitter
+    a(href="/users/auth/twitter") Twitter
 ```
