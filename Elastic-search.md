@@ -52,3 +52,9 @@ You can manually load product data into the search index by running the rake tas
 ```shell
 rake spree_elasticsearch:load_products
 ```
+
+And you can verify the data was loaded, by issuing a search with `curl`
+
+```shell
+curl localhost:9200/your_app_name_development/_search?pretty=true
+```
