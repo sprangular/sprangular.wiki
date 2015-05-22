@@ -17,3 +17,30 @@ Spree.config do |config|
   config.searcher_class = Spree::Search::Elasticsearch
 end
 ```
+
+## Setup ES Locally or Remotely
+
+To install locally, see [setup guide](https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html)
+You can verify if you Elastic Search is running by issuing a `curl localhost:9200`
+
+## Configure elastic search server
+
+Add a `config/elasticsearch.yml`
+
+```yaml
+defaults: &defaults
+  hosts: ["<%= ENV['ELASTIC_SEARCH_URI'] || '127.0.0.1:9200' %>"]
+  bootstrap: true
+
+development:
+  <<: *defaults
+  index: my_app_name_development
+
+test:
+  <<: *defaults
+  index: my_app_name_test
+
+production:
+  <<: *defaults
+  index: my_app_name
+```
