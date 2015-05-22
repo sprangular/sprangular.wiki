@@ -98,3 +98,5 @@ Available parameters:
 - `price_min` - minimum price, example: `/products?price[min]=100`
 - `price_max` - maximum price, example: `/products?price[max]=1000`
 - `sorting` - the sort direction, available options: `name_asc`, `name_desc`, `price_asc`, `price_desc`, `score`
+- `page` - the page number, default is 1
+- `per_page` - the number returned by page, the default is `Spree::Config.products_per_page`
