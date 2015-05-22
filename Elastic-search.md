@@ -58,3 +58,27 @@ And you can verify the data was loaded, by issuing a search with `curl`
 ```shell
 curl localhost:9200/your_app_name_development/_search?pretty=true
 ```
+
+## Setup cron job for building search index
+
+Add `whenever` gem,
+
+```ruby
+# in Gemfile, add:
+gem 'whenever', require: false
+```
+
+Add a `config/schedule.rb`:
+
+```shell
+wheneverize .
+```
+
+In your `config/schedule.rb` setup a time to run the rake task:
+
+```ruby
+# example:
+every 1.day, at: '4am' do
+  rake "spree_elasticsearch:load_products"
+end
+```
