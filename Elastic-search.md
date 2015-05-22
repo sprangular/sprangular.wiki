@@ -94,6 +94,7 @@ Available parameters:
 - `taxon` - the base taxon, example: `/t/shirt` or `/products?taxon=shirt`
 - `taxons` - list of taxons (hash), example: `/products?taxons[1]=2,3,4&taxons[33]=13,34`
 - `optionTypes` - list of options type/values (hash), example: `/products?optionTypes[1]=2,3,4&optionTypes[33]=13,34`
+- `properties` - list of properties (hash), example: `/products?properties[screen]=15in`
 - `price_min` - minimum price, example: `/products?price[min]=100`
 - `price_max` - maximum price, example: `/products?price[max]=1000`
 - `sorting` - the sort direction, available options: `name_asc`, `name_desc`, `price_asc`, `price_desc`, `score`
