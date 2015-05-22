@@ -11,4 +11,5 @@ Welcome to the Sprangular wiki!
 - [Handling Events](handling-events)
 - [Extensions/Gems](Sprangular-extensions-gems)
 - [OAuth Integration](OAuth-integration)
+- [Elastic Search](Elastic-search)
 - [Development Guide](development-guide)
