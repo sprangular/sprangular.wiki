@@ -41,7 +41,7 @@ test:
   index: my_app_name_test
 
 production:
-  hosts: ["<product url here>"]
+  hosts: ["<production url here>"]
   bootstrap: true
   index: my_app_name
 ```
