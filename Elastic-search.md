@@ -29,7 +29,7 @@ Add a `config/elasticsearch.yml`
 
 ```yaml
 defaults: &defaults
-  hosts: ["<%= ENV['ELASTIC_SEARCH_URI'] || '127.0.0.1:9200' %>"]
+  hosts: ["127.0.0.1:9200"]
   bootstrap: true
 
 development:
@@ -41,7 +41,8 @@ test:
   index: my_app_name_test
 
 production:
-  <<: *defaults
+  hosts: ["<product url here>"]
+  bootstrap: true
   index: my_app_name
 ```
 
