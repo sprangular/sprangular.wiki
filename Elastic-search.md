@@ -45,7 +45,9 @@ production:
   index: my_app_name
 ```
 
-## Manually Index your Product Data
+## Create index
+
+You can manually load product data into the search index by running the rake task:
 
 ```shell
 rake spree_elasticsearch:load_products
