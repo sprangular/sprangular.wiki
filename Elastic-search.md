@@ -44,3 +44,9 @@ production:
   <<: *defaults
   index: my_app_name
 ```
+
+## Manually Index your Product Data
+
+```shell
+rake spree_elasticsearch:load_products
+```
