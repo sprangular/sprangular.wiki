@@ -83,3 +83,17 @@ every 1.day, at: '4am' do
   rake "spree_elasticsearch:load_products"
 end
 ```
+
+## Filtering your app
+
+Sprangular supports many filtering options, they are passed as query string params to `/products` or `/t/*` urls.
+
+Available parameters:
+
+- `keywords` - free text search, example: `/products?keywords=shirt`
+- `taxon` - the base taxon, example: `/t/shirt` or `/products?taxon=shirt`
+- `taxons` - list of taxons (hash), example: `/products?taxons[1]=2,3,4&taxons[33]=13,34`
+- `optionTypes` - list of options type/values (hash), example: `/products?optionTypes[1]=2,3,4&optionTypes[33]=13,34`
+- `price_min` - minimum price, example: `/products?price[min]=100`
+- `price_max` - maximum price, example: `/products?price[max]=1000`
+- `sorting` - the sort direction, available options: `name_asc`, `name_desc`, `price_asc`, `price_desc`, `score`
